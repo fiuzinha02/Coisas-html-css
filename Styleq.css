@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: arial, sans-serif;
+}
+body {
+  background-image: url("/atividade/windows_xp_14.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+header {
+  background-color: rgb(57, 57, 57);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 15px;
+}
+form {
+  width: 700px;
+  background-color: rgb(54, 54, 54);
+  border-radius: 50px;
+  color: white;
+  padding: 20px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+}
+main {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+label {
+  width: 100%;
+  font-weight: bold;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+input,
+select,
+textarea {
+  cursor: pointer;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.Dados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.Dados input {
+  flex: 1 1 48%;
+}
+.Dados input [type="number"] {
+  flex: 0 1 100%;
+}
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 5px;
+}
+legend {
+  font-weight: bold;
+  padding: 0, 10px;
+}
+footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+}
+button {
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button[type="submit"] {
+  background: rgb(93, 156, 0);
+  color: rgb(255, 255, 255);
+}
+
+button[type="reset"] {
+  background: red;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+footer button {
+  background-color: blue;
+}

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="Pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+    <link rel="stylesheet" href="Styleq.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <p>Formulario para entrar no grupo de assovio</p>
+      </nav>
+    </header>
+    <main>
+      <form action="Perguntas" method="post">
+        <fieldset>
+          <legend>Dados Pessoais</legend>
+          <div class="Dados">
+            <label for="nome">Nome Completo:</label>
+            <input id="nome" type="text" placeholder="Digite seu nome" />
+
+            <label for="email">E-mail:</label>
+            <input id="email" type="email" placeholder="Digite seu e-mail" />
+
+            <label for="senha">Senha:</label>
+            <input id="senha" type="password" />
+
+            <label for="nascimento">Data de Nascimento</label>
+            <input id="nascimento" type="date" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Contato</legend>
+          <div class="Dados">
+            <label for="tel">Telefone</label>
+            <input id="tel" type="number" placeholder="(DDD) 99999-9999" />
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferências</legend>
+          <p>Sexo</p>
+          <label for="masculino">Masculino</label>
+          <input type="radio" id="Masculino" name="sexo" value="masculino" />
+
+          <label for="feminino">Feminino</label>
+          <input type="radio" id="Feminino" name="sexo" value="feminino" />
+
+          <p>Interesses</p>
+          <label
+            ><input type="checkbox" name="interesses" value="anime" />
+            Anime</label
+          >
+          <label
+            ><input type="checkbox" name="interesses" value="series" />
+            Séries</label
+          >
+          <label
+            ><input type="checkbox" name="interesses" value="filmes" />
+            Filmes</label
+          >
+          <label
+            ><input type="checkbox" name="interesses" value="musica" />
+            Música</label
+          >
+          <label
+            ><input type="checkbox" name="interesses" value="programacao" />
+            Programação</label
+          >
+          <label
+            ><input type="checkbox" name="interesses" value="jogos" />
+            Jogos</label
+          >
+        </fieldset>
+
+        <fieldset>
+          <legend>Mensagem</legend>
+
+          <label for="Mensagem">Envie um Comentario</label>
+          <textarea
+            type="textarea"
+            name="coment"
+            rows="5"
+            cols="30"
+            id="coment"
+          ></textarea>
+        </fieldset>
+
+        <fieldset>
+          <legend>Seleção Endereço</legend>
+
+          <label for="Estado">Estado</label>
+          <select name="estado" id="estado">
+            <option value="">Selecione um estado</option>
+
+            <option value="AC">Acre</option>
+            <option value="AL">Alagoas</option>
+            <option value="AP">Amapá</option>
+            <option value="AM">Amazonas</option>
+            <option value="BA">Bahia</option>
+            <option value="CE">Ceará</option>
+            <option value="DF">Distrito Federal</option>
+            <option value="ES">Espírito Santo</option>
+            <option value="GO">Goiás</option>
+            <option value="MA">Maranhão</option>
+            <option value="MT">Mato Grosso</option>
+            <option value="MS">Mato Grosso do Sul</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="PA">Pará</option>
+            <option value="PB">Paraíba</option>
+            <option value="PR">Paraná</option>
+            <option value="PE">Pernambuco</option>
+            <option value="PI">Piauí</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="RN">Rio Grande do Norte</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="RO">Rondônia</option>
+            <option value="RR">Roraima</option>
+            <option value="SC">Santa Catarina</option>
+            <option value="SP">São Paulo</option>
+            <option value="SE">Sergipe</option>
+            <option value="TO">Tocantins</option>
+          </select>
+
+          <label for="Cidades">Cidade</label>
+          <select name="cidades" id="cidades">
+            <option value="">Selecione uma cidade</option>
+
+            <option value="Curitiba">Curitiba</option>
+            <option value="Londrina">Londrina</option>
+            <option value="Maringá">Maringá</option>
+            <option value="Ponta Grossa">Ponta Grossa</option>
+            <option value="Cascavel">Cascavel</option>
+            <option value="Foz do Iguaçu">Foz do Iguaçu</option>
+            <option value="São José dos Pinhais">São José dos Pinhais</option>
+            <option value="Colombo">Colombo</option>
+            <option value="Guarapuava">Guarapuava</option>
+            <option value="Paranaguá">Paranaguá</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ações</legend>
+
+          <button type="submit">Enviar</button>
+          <button type="reset">Limpar</button>
+        </fieldset>
+      </form>
+    </main>
+    <footer>
+      <button>
+        <a href="https://www.youtube.com/watch?v=qkl2btFHZHY" target="blank"
+          >Muito Obrigado</a
+        >
+      </button>
+    </footer>
+  </body>
+</html>
